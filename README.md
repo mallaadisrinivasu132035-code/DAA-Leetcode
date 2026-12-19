@@ -16,6 +16,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0136-single-number) |
 | [0455-assign-cookies](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0455-assign-cookies) |
+| [0704-binary-search](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0704-binary-search) |
 ## Hash Table
 |  |
 | ------- |
@@ -38,6 +39,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0035-search-insert-position) |
+| [0704-binary-search](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0704-binary-search) |
 ## Greedy
 |  |
 | ------- |
