@@ -8,6 +8,7 @@
 | [0014-longest-common-prefix](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0035-search-insert-position) |
+| [0136-single-number](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0136-single-number) |
 | [0455-assign-cookies](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0455-assign-cookies) |
 ## Hash Table
 |  |
@@ -42,4 +43,8 @@
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0455-assign-cookies) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
