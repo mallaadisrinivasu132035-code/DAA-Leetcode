@@ -14,6 +14,7 @@
 | [0031-next-permutation](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0035-search-insert-position) |
+| [0047-permutations-ii](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0047-permutations-ii) |
 | [0066-plus-one](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -67,6 +68,7 @@
 | [0015-3sum](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0018-4sum) |
+| [0047-permutations-ii](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0088-merge-sorted-array) |
 | [0455-assign-cookies](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0455-assign-cookies) |
 ## Quicksort
@@ -114,6 +116,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0022-generate-parentheses) |
+| [0047-permutations-ii](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0047-permutations-ii) |
 ## Bracket Sequences
 |  |
 | ------- |
