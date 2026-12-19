@@ -25,6 +25,7 @@
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0014-longest-common-prefix](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0014-longest-common-prefix) |
 ## Trie
 |  |
@@ -33,6 +34,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0088-merge-sorted-array) |
 | [0455-assign-cookies](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0455-assign-cookies) |
@@ -62,6 +64,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0118-pascals-triangle](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -85,4 +88,8 @@
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
