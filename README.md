@@ -31,6 +31,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0014-longest-common-prefix](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0014-longest-common-prefix) |
+| [0022-generate-parentheses](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0022-generate-parentheses) |
 ## Trie
 |  |
 | ------- |
@@ -77,6 +78,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0022-generate-parentheses](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0022-generate-parentheses) |
 | [0118-pascals-triangle](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -104,4 +106,12 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0005-longest-palindromic-substring) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0022-generate-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
