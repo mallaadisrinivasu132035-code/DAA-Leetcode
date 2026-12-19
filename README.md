@@ -17,6 +17,7 @@
 | [0136-single-number](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0136-single-number) |
 | [0455-assign-cookies](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0455-assign-cookies) |
 | [0704-binary-search](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0704-binary-search) |
+| [1018-binary-prefix-divisible-by-5](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/1018-binary-prefix-divisible-by-5) |
 ## Hash Table
 |  |
 | ------- |
@@ -57,6 +58,7 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0136-single-number) |
+| [1018-binary-prefix-divisible-by-5](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/1018-binary-prefix-divisible-by-5) |
 ## Dynamic Programming
 |  |
 | ------- |
