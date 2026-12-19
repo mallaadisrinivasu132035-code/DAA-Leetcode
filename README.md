@@ -8,6 +8,7 @@
 | [0011-container-with-most-water](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0066-plus-one) |
@@ -39,6 +40,7 @@
 | [0005-longest-palindromic-substring](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0088-merge-sorted-array) |
 | [0455-assign-cookies](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0455-assign-cookies) |
@@ -56,6 +58,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0088-merge-sorted-array) |
 | [0455-assign-cookies](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0455-assign-cookies) |
 ## Quicksort
