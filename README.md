@@ -12,6 +12,7 @@
 | [0018-4sum](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0031-next-permutation) |
+| [0033-search-in-rotated-sorted-array](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0088-merge-sorted-array) |
@@ -52,6 +53,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/mallaadisrinivasu132035-code/DAA-Leetcode/tree/master/0704-binary-search) |
 ## Greedy
